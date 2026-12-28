@@ -4,6 +4,8 @@ Instruments and the pictures people made of music, from a stone with the oldest 
 
 **Visit: https://chrisouta.github.io/meridian_music/**
 
+It is one of fourteen museums in the gardens round a lake. The gate at the end of its garden leads out into [the valley](https://chrisouta.github.io/meridian_museum/), and from there to all the others.
+
 Behind the foyer lies a garden with a bandstand. A concert hall under coloured glass follows, then the workshop of a violin maker and a small opera house. To the west are Europe and North America: first sounds, the Middle Ages, lutes, Cremona, guitars, banjos, flutes, reeds, harpsichords, pianos, brass and music machines. To the east are China, Japan, India, Africa, the Americas, the lands from Morocco to Iran, and rooms for paintings, dance, written music and posters. It is a sister of [The Meridian](https://chrisouta.github.io/meridian_museum/), the general museum, whose garden has a door that leads here.
 
 ## Walking
@@ -14,7 +16,7 @@ Behind the foyer lies a garden with a bandstand. A concert hall under coloured g
 | Look | drag, or press F for mouse look |
 | Step up to a work | click it |
 | Hear a work | the button "Hear it" in its panel |
-| Plan, tours, catalogue | the buttons at the top right |
+| Map, tours, catalogue, evening | the buttons at the top right |
 
 ## Sources and their licences
 
